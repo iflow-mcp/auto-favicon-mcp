@@ -1,5 +1,5 @@
 [project]
-name = "auto-favicon"
+name = "iflow-mcp_auto-favicon"
 version = "1.0.1"
 description = "A Model Context Protocol server providing tools for automatic favicon generation from PNG images or URLs"
 readme = "README.md"
